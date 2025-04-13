@@ -9,6 +9,8 @@ Los resultados revelan que existe un bajo porcentaje de respuestas con grado de 
 
 **Autores**: Estela Mayor-Alonso, Javier Vidal, Agustín Rodríguez-Esteban (Universidad de León, España)
 
+**Palabras clave**: Inteligencia artificial, chatbots, universidad, orientación, educación
+
 
 ### Aspectos innovadores de RAG-UNI-FIEE:
 - Utiliza tecnología de Recuperación de Información Aumentada (RAG) mientras que el proyecto de la Universidad de León solo evalúa chatbots convencionales
@@ -18,6 +20,7 @@ Los resultados revelan que existe un bajo porcentaje de respuestas con grado de 
 - Utiliza modelos de lenguaje modernos potenciados por recuperación documental, previniendo "alucinaciones" que podrían estar presentes en los chatbots analizados por la Universidad de León
 - Se centra en la construcción de soluciones, no solo en la evaluación, ofreciendo un aporte práctico inmediato para los estudiantes
 
+### link:https://www.edutec.es/revista/index.php/edutec-e/article/view/2971/1185
 
 
 ## 2. Optimización de Procesos y Solicitudes Universitarias a través de un Chatbot: Fortalecimiento del Acceso a la Información en la Universidad Valle del Momboy
@@ -40,3 +43,35 @@ Estas mejoras están diseñadas para ofrecer un servicio más eficiente y mejora
 - Utiliza GitHub para versionado y metodologías de desarrollo colaborativo, facilitando la extensibilidad y mejora continua
 - Incluye una fase de validación y pruebas con usuarios finales como parte integral del proceso de desarrollo
 - Ofrece una solución técnicamente más avanzada, utilizando las capacidades más recientes en procesamiento de lenguaje natural y recuperación de información
+
+### link: https://repositorio.uvm.edu.ve/server/api/core/bitstreams/2b68d8ed-5297-4a9c-9a20-da15347cfebe/content
+
+## 3. Battling Botpoop using GenAI for Higher Education: Professor Leodar (Nanyang Technological University)
+
+### Resumen
+Este estudio presenta "Professor Leodar", un chatbot RAG personalizado que habla Singlish (inglés de Singapur), diseñado para mejorar la experiencia educativa mientras reduce la información de baja calidad ("Botpoop") en respuestas estudiantiles. Implementado en la Universidad Tecnológica de Nanyang en Singapur, el sistema ofrece orientación personalizada, disponibilidad 24/7 e información contextualmente relevante.
+
+A través de un enfoque metodológico mixto, se evaluó el impacto de Professor Leodar en el aprendizaje, compromiso y preparación para exámenes, con un 97.1% de participantes reportando experiencias positivas. A diferencia de los enfoques que ajustan LLMs en conjuntos de datos estáticos, Professor Leodar utiliza Generación Aumentada por Recuperación para proporcionar información contextualmente relevante basada en contenidos específicos de los cursos, actualizados en tiempo real.
+
+Los resultados demuestran que la interacción con el chatbot mejoró significativamente el aprendizaje percibido y real de los estudiantes, sirviendo como un tutor disponible 24/7 que proporcionó orientación personalizada y facilitó la exploración autodirigida, reduciendo positivamente la prevalencia de información incorrecta en exámenes finales y tareas.
+
+**Autores**: Maung Thway, Jose Recatala-Gomez, Fun Siong Lim, Kedar Hippalgaonkar, Leonard W. T. Ng (Nanyang Technological University, Singapur)
+
+**Palabras clave**: Inteligencia artificial generativa, Modelos de lenguaje grandes, Educación superior, Chatbot RAG
+
+
+### Similitudes con el proyecto de RAG-UNI-FIEE:
+- Ambos implementan arquitectura RAG (Retrieval Augmented Generation) para proporcionar respuestas basadas en documentos institucionales
+- Los dos proyectos buscan reducir información incorrecta o "alucinaciones" mediante anclaje a documentos oficiales
+- Tanto RAG-UNI-FIEE como Professor Leodar están orientados a estudiantes de ingeniería en contexto universitario
+- Ambos proyectos identifican la necesidad de disponibilidad 24/7 para consultas estudiantiles
+- Los dos sistemas utilizan tecnologías modernas de procesamiento de lenguaje natural
+
+### Aspectos innovadores diferenciales de RAG-UNI-FIEE:
+- Metodología SCRUM adaptada específicamente para equipos pequeños, mientras que el paper de NTU no detalla su metodología de desarrollo
+- Enfoque en acceso a syllabus y bibliografía de cursos, no solo en reglamentos generales como parece ser el caso de Professor Leodar
+- Diseño de sprints semanales con entregables concretos que facilitan la adaptación ágil del sistema
+- Estructura clara de roles y artefactos de SCRUM que permite un desarrollo escalable y cooperativo
+- Arquitectura específicamente adaptada al contexto latinoamericano y a las necesidades particulares de estudiantes de la FIEE-UNI
+- Potencial de extender el proyecto a otras facultades siguiendo la misma metodología y arquitectura base
+### link: https://arxiv.org/pdf/2406.07796
